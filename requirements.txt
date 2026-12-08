@@ -9,7 +9,7 @@ langchain-core
 langchain-text-splitters
 langchain-chroma
 langchain-ollama
-langchain-google-genai
+langchain-groq
 
 # Vector Database
 chromadb

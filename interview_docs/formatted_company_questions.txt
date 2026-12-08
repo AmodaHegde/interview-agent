@@ -1,0 +1,119 @@
+{
+  "company": "Dell",
+  "question": "AWS: Multiple regional deployment with automated failover: An international financial services firm is planning its infrastructure deployment in the cloud. They handle high volumes of sensitive transactional data daily and need to ensure business continuity even in the event of regional outages. Their primary requirement is to design a multi-regional deployment with automated failover mechanisms. The firm's goal is data redundancy and application availability across regions. Which approach should the company adopt for maximum resilience and minimum recovery time?"
+}
+
+{
+  "company": "Dell",
+  "question": "Security architectural review: A new security engineer in a bank must first perform a security architectural review for a newly designed feature that lets customers download their monthly bank statements stored on an Amazon S3 bucket. How should the engineer grant customers/users access to view uploaded statements without creating new AWS Identity and Access Management (IAM) credentials for each user while also protecting objects against accidental deletion?"
+}
+
+{
+  "company": "Dell",
+  "question": "Load balancing is a technique used to distribute a load across multiple devices, servers for example. Often it is configured to distribute the load evenly. Which of the following are true?"
+}
+
+{
+  "company": "Dell",
+  "question": "Subarray Sum: A subarray is a contiguous segment of an array. Given an array of n integers, determine the sum of all elements across all subarrays of that array. Example 1: For a three-element array [4, 5, 6], the 1-element subarrays are [4], [5], [6]; 2-element subarrays are [4, 5], [5, 6]; 3-element subarray is [4, 5, 6]. The sum of all subarrays is 4 + 5 + 6 + (4+5) + (5+6) + (4+5+6) = 50. Return 50."
+}
+
+{
+  "company": "ResMed",
+  "question": "From the given data table and SQL queries, identify the output."
+}
+
+{
+  "company": "ResMed",
+  "question": "Players pick numbered balls in a lucky draw. If a player picks the same ball number more than K times, the player is disqualified. Given N records containing player IDs and the balls they picked, find the number of disqualified players."
+}
+
+{
+  "company": "ResMed",
+  "question": "Sections: Aptitude 1, Aptitude 2, Logical Reasoning, Quantitative Answering, Data Science, AI, ML, SQL, Coding 1, Coding 2. Question: How to change rows and columns of a pandas DataFrame?"
+}
+
+{
+  "company": "ResMed",
+  "question": "Aptitude (1): letter patterns (2), picture patterns (2), two statements were given to check if we need both statements to prove the main statement. Aptitude (2): upstream/downstream, fractions problem, order of people, total no. of people. Also Data Science, AI, ML, SQL, Python. Coding 1: least distance from the other house to fill capacity of one house. Coding 2: what's the maximum floor you can reach."
+}
+
+{
+  "company": "Dell",
+  "question": "Question on sliding window: Input 1: [1,2,3,4,5], Output: (1+2+3+4+5) + ((1+2)+(2+3)+(3+4)+(4+5)) + ((1+2+3)+(3+4+5)) + 1+2+3+4. Answer: 35."
+}
+
+{
+  "company": "Dell",
+  "question": "Coding question: Break a palindrome. MCQs: 1. Finding error in given code snippet (binary search, singly-linked list) (3) 2. Finding the value returned by the given code (3) 3. Question on load balancing."
+}
+
+{
+  "company": "ResMed",
+  "question": "Coding Question 1: You are given a 2D array where each entry contains a player ID and the ball they picked. Each ball has a maximum pick limit, and if the number of players picking a ball exceeds this limit, all such players are eliminated. Determine the list of eliminated players.\n\nCoding Question 2: You are given a mapping from letters (a to e) to a list of integers. Each letter can be replaced by any one of the numbers assigned to it. Given a string (phrase) consisting of these letters, your task is to generate all possible permutations of numbers by selecting one number for each character in the string, while preserving the order of characters. (For example, if a -> [9, 8, 10] and b -> [3, 4, 5], and input is 'ab', valid permutations include [9,3], [9,4], etc.) Compute the sum of all such permutations, and return the result modulo 10^6 + 7."
+}
+
+{
+  "company": "ResMed",
+  "question": "1. GCD of length, breadth, height and then subtracting that to make the volume of cuboid 0.\n2. Some problem related to matrix, finding the minimum distance between the closest house."
+}
+
+{
+  "company": "ResMed",
+  "question": "Coding Question 1: You are given an integer N, representing the number of friends, and an array arr of size N, where each element represents the house number where a friend lives. For each friend, calculate the distance to the nearest other friend's house (defined as the absolute difference between their house numbers). Return an array of size N containing the minimum distance to the nearest friend for each friend. Example: N=3, arr=[1, 3, 8] -> Output: [2, 2, 5]."
+}
+
+{
+  "company": "ResMed",
+  "question": "You are given an integer N representing the number of binary strings, and an array S of N binary strings. For each binary string, count the number of substrings that contain an equal number of 0s and 1s. Return the result as an array of integers."
+}
+
+{
+  "company": "ResMed",
+  "question": "MCQs: logical reasoning, SQL, hypothesis, ML scenario-based questions. Coding: 1. Counting maximum number of right-inverted matrix in a given matrix. 2. Given two lists, find the maximum count of aligned index with same number (any number of cyclic shifts are allowed)."
+}
+
+{
+  "company": "Dell",
+  "question": "Prompt Engineering: Mask Personally Identifiable Information. Customers are reaching out to a bank regarding transaction issues on their accounts via email. A Data Protection Officer must mask sensitive information before storing the emails. Task: Write prompts to query the customer emails and mask the following information: Customer name should be replaced with [NAME], Credit card number should be replaced with [CARD], Contact number should be replaced with [PHONE], Any monetary amounts with [AMOUNT]. NOTE: The {testcase} input field is a placeholder that will be auto-filled with various inputs to test the prompt."
+}
+
+{
+  "company": "ResMed",
+  "question": "1. You are given two arrays A and B of same size N. You can rotate A left, rotate right, or keep it as it is. For each rotation, count how many positions i have A[i] == B[i]. Return the maximum such count. (Additional topics: Aptitude, Logical reasoning, SQL, hypothesis, data-related questions)."
+}
+
+{
+  "company": "Dell",
+  "question": "1. Ascending binary sorting"
+}
+
+{
+  "company": "ResMed",
+  "question": "1. Number of valid OTPs: Given nums, in a range 1 to nums+1, generate all valid OTPs such that the length of the OTP is even and the mid-to-left of OTP is exactly the same as right-to-mid (e.g., nums = 1010 -> valid OTPs = 11, 22, 33, 44, 55, 66, 77, 88, 99, 1010; return 10).\n2. Matrix with 1s and 0s: find the number of triangles possible in that matrix with its edge value being 1."
+}
+
+{
+  "company": "ResMed",
+  "question": "1. Infinite terms: You are given multiple sets of item costs. For each set, you must select a fixed number of distinct items, where each item can be chosen an infinite number of times. You are given two independent groups of inputs (Group 1: input1 list of costs, input2 integer k1 distinct items; Group 2: input3 list of costs, input4 integer k2 distinct items). Each item can be selected multiple times (infinite supply), and the goal is to always select the minimum total cost."
+}
+
+{
+  "company": "ResMed",
+  "question": "Nearest Greater Subsequence Number: Given two integers num and k, generate all possible subsequences of the digits of num (while preserving order). From these subsequences, form integers and return the smallest integer that is strictly greater than k. If no such subsequence exists, return -1. Example: num = 123, k = 14 -> Valid subsequences > 14 are 23, 123 -> Output: 23."
+}
+
+{
+  "company": "Dell",
+  "question": "Count Binary Substrings (LeetCode #696): Given a binary string s, count the number of substrings that have an equal number of 0s and 1s, where all the 0s and all the 1s in the substring are grouped consecutively. Example: Input '00110011' -> Output: 6."
+}
+
+{
+  "company": "Infineon",
+  "question": "Graphs program related to cost and best path."
+}
+
+{
+  "company": "Novartis",
+  "question": "No Written test."
+}

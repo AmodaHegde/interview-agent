@@ -11,7 +11,9 @@ __pycache__/
 *.py[cod]
 
 # Generated vector database
-chroma_interview_db/
+chroma_interview_db*/
+chroma_interview_db_active.json*
+rag_timings.log*
 
 # actual data
 intervew_docs/
